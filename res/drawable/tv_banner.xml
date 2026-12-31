@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path android:fillColor="#0F172A" android:pathData="M0,0h320v180h-320z"/>
+    <path android:fillColor="#1E293B" android:pathData="M16,16 h288 a12,12 0 0 1 12,12 v124 a12,12 0 0 1 -12,12 h-288 a12,12 0 0 1 -12,-12 v-124 a12,12 0 0 1 12,-12 z"/>
+    <!-- Remote icon on left -->
+    <path android:fillColor="#38BDF8" android:pathData="M46,38 h48 a10,10 0 0 1 10,10 v84 a10,10 0 0 1 -10,10 h-48 a10,10 0 0 1 -10,-10 v-84 a10,10 0 0 1 10,-10 z"/>
+    <path android:fillColor="#0F172A" android:pathData="M52,46 h36 a6,6 0 0 1 6,6 v72 a6,6 0 0 1 -6,6 h-36 a6,6 0 0 1 -6,-6 v-72 a6,6 0 0 1 6,-6 z"/>
+    <path android:fillColor="#F43F5E" android:pathData="M70,62 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+    <path android:fillColor="#E2E8F0" android:pathData="M56,82 h28 v6 h-28 z"/>
+    <path android:fillColor="#E2E8F0" android:pathData="M56,96 h28 v6 h-28 z"/>
+    <path android:fillColor="#38BDF8" android:pathData="M56,110 h28 v6 h-28 z"/>
+    <!-- IR waves -->
+    <path android:fillColor="#38BDF8" android:pathData="M132,74 h144 v12 h-144 z"/>
+    <path android:fillColor="#94A3B8" android:pathData="M132,98 h104 v8 h-104 z"/>
+    <path android:fillColor="#64748B" android:pathData="M132,114 h76 v6 h-76 z"/>
+</vector>
